@@ -57,7 +57,7 @@ proxy-providers:
   ikuuu:
     type: http
     path: ./ikuuu.yaml
-    url: https://ulblm.no-mad-sub.one/link/L2G2hRaaO1nQb5Xw?clash=3&extend=1
+    url: https://y1xza.no-mad-sub.one/link/L2G2hRaaO1nQb5Xw?clash=3&extend=1
     interval: 86400
     health-check:
       enable: true
